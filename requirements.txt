@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+langchain-chroma
+langchain-openai
+langchain-ollama
+langchain-deepseek
+langchain-text-splitters
+python-dotenv
+requests
+tiktoken
+unstructured[md]
+python-dotenv
